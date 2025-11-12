@@ -1,0 +1,22 @@
+Code Review Assignments:
+==============================
+
+Jamil → reviews → Dominik
+Dominik → reviews → Neji
+Neji → reviews → Anna
+Anna → reviews → Ali W
+Ali W → reviews → Svante
+Svante → reviews → Soma
+Soma → reviews → Peder
+Peder → reviews → Lotus
+Lotus → reviews → Oskar
+Oskar → reviews → Dilan
+Dilan → reviews → Faid
+Faid → reviews → Love
+Love → reviews → Elmin
+Elmin → reviews → Ali Q
+Ali Q → reviews → Daniel
+Daniel → reviews → Hazar
+Hazar → reviews → Max
+Max → reviews → Frans
+Frans → reviews → Jamil
